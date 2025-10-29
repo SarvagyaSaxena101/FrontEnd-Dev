@@ -1,0 +1,67 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f2f5;
+    color: #333;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 40px;
+    color: #2c3e50;
+}
+
+/* Product Gallery - CSS Grid */
+.product-gallery {
+    display: grid; /* Use CSS Grid */
+    grid-template-columns: repeat(4, 1fr); /* 4 columns for desktop */
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Product Card Styles */
+.product-card {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    display: flex; /* Use flexbox to ensure equal height */
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+.product-card:hover {
+    transform: scale(1.05); /* Scale up on hover */
+}
+
+.product-card h2 {
+    font-size: 1.5em;
+    color: #007bff;
+    margin-top: 0;
+}
+
+.product-card .price {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #28a745;
+    margin-top: auto; /* Push price to the bottom */
+}
+
+/* Responsive Layout */
+@media (max-width: 992px) {
+    .product-gallery {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+    }
+}
+
+@media (max-width: 600px) {
+    .product-gallery {
+        grid-template-columns: 1fr; /* 1 column on mobile */
+    }
+}

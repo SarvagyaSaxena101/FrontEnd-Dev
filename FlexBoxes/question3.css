@@ -1,0 +1,112 @@
+/* General Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+    display: flex; /* Use flexbox for overall page layout */
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+    background-color: #34495e;
+    color: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* Flexbox for navigation links */
+    justify-content: space-around; /* Spaced evenly */
+    align-items: center;
+}
+
+header nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: #2c3e50;
+    border-radius: 5px;
+}
+
+/* Main Content Area */
+main {
+    flex: 1; /* Allow main content to grow */
+    display: flex; /* Flexbox for main boxes */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    padding: 40px 20px;
+    gap: 30px;
+    flex-wrap: wrap; /* Allow boxes to wrap */
+}
+
+.main-box {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    text-align: center;
+    flex: 1 1 300px; /* Responsive sizing for boxes */
+    max-width: 350px;
+    transition: transform 0.3s ease; /* Smooth hover effect */
+}
+
+.main-box:hover {
+    transform: rotate(2deg); /* Rotate on hover */
+}
+
+.main-box h2 {
+    font-size: 1.8em;
+    color: #007bff;
+    margin-top: 0;
+}
+
+.main-box p {
+    color: #555;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #2c3e50;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    width: 100%; /* Spans full width */
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    header nav ul {
+        flex-direction: column; /* Stack nav links vertically */
+    }
+
+    header nav ul li {
+        margin: 10px 0;
+    }
+
+    main {
+        flex-direction: column; /* Stack main boxes vertically */
+    }
+
+    .main-box {
+        width: 90%;
+        max-width: 400px;
+    }
+}
