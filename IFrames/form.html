@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form with Iframe</title>
+</head>
+<body>
+    <h1>Submit Your Information</h1>
+    <form action="result.html" target="resultFrame">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>Result:</h2>
+    <iframe name="resultFrame" src="about:blank" width="100%" height="100" frameborder="0"></iframe>
+</body>
+</html>
