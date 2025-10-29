@@ -1,0 +1,64 @@
+/* Attribute Selectors */
+
+/* Selects all elements with a type attribute equal to "text" */
+input[type="text"] {
+    border: 2px solid #3498db;
+}
+
+/* Selects all a elements with an href attribute starting with "https" */
+a[href^="https"] {
+    color: #2ecc71;
+}
+
+/* Pseudo-classes */
+
+/* Selects a p element that is the second child of its parent */
+.pseudo-class-container p:nth-child(2n) {
+    background-color: #f1c40f;
+}
+
+/* Selects an element when the user mouses over it */
+a:hover {
+    text-decoration: none;
+}
+
+/* Selects an input element when it has focus */
+input:focus {
+    outline: 2px solid #e74c3c;
+}
+
+/* Pseudo-elements */
+
+/* Inserts content before the content of the selected element */
+.pseudo-element::before {
+    content: "BEFORE ";
+    color: #9b59b6;
+}
+
+/* Inserts content after the content of the selected element */
+.pseudo-element::after {
+    content: " AFTER";
+    color: #e67e22;
+}
+
+/* Combinators */
+
+/* Descendant combinator - selects all p elements inside .combinator-container */
+.combinator-container p {
+    margin-left: 10px;
+}
+
+/* Child combinator - selects all p elements that are a direct child of a div */
+div > p {
+    font-weight: bold;
+}
+
+/* Adjacent sibling combinator - selects the first p element that is placed immediately after another p element */
+p + p {
+    font-style: italic;
+}
+
+/* General sibling combinator - selects all p elements that are siblings of another p element */
+p ~ p {
+    text-decoration: underline;
+}

@@ -1,0 +1,56 @@
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fdfdfd;
+}
+
+article {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Helvetica', sans-serif;
+    font-size: 3em;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+p {
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+p:last-of-type {
+    font-size: 1.2em;
+    font-weight: lighter;
+    line-height: 1.8;
+    letter-spacing: 1px;
+}
+
+mark {
+    background-color: #f1c40f;
+    color: #000;
+}
+
+strong {
+    color: #e74c3c;
+}
+
+em {
+    color: #3498db;
+}
+
+p:last-of-type::first-letter {
+    font-size: 3em;
+    float: left;
+    margin-right: 10px;
+    line-height: 1;
+}
+
+p:last-of-type::first-line {
+    font-weight: bold;
+}
