@@ -1,0 +1,60 @@
+/* General Body Styles */
+body {
+    font-family: 'Times New Roman', serif; /* Custom font style */
+    margin: 0;
+    background-color: #f0f0f0; /* Background color to the page */
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto; /* Padding around the main content area */
+    padding: 30px;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    color: #2c3e50;
+    column-span: all; /* Heading spans across all columns */
+}
+
+/* Column Layout for Article Text */
+p {
+    text-align: justify; /* Justify all text */
+    margin-bottom: 1em;
+    /* Three vertical text columns */
+    column-count: 3;
+    column-gap: 30px; /* Column gap */
+}
+
+/* Image alignment */
+.float-left-image {
+    float: left; /* Image aligned to the left */
+    margin-right: 20px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Layout */
+@media (max-width: 992px) {
+    p {
+        column-count: 2; /* Two columns on medium screens */
+    }
+}
+
+@media (max-width: 600px) {
+    p {
+        column-count: 1; /* Single column on small screens */
+    }
+    .float-left-image {
+        float: none;
+        display: block;
+        margin: 0 auto 20px auto;
+    }
+}
