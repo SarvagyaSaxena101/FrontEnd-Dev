@@ -1,1 +1,0 @@
-*{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}body{margin:20px}main.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px} .item{padding:16px;border-radius:8px;background:#f8fbff} @media(max-width:700px){main.grid{grid-template-columns:1fr} .item{display:flex;flex-direction:column} .item h3{width:100%;}}
