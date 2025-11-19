@@ -1,0 +1,10 @@
+const marks = [88,76,92,54,69];
+const anyFail = marks.some(m=>m<35);
+const total = marks.reduce((s,m)=>s+m,0);
+const avg = total / marks.length;
+const percent = avg;
+if(anyFail) console.log('Detained');
+else if(percent>=85) console.log('Promoted with Distinction');
+else if(percent>=50) console.log('Promoted');
+else console.log('Detained');
+console.log('Average:', avg.toFixed(2));
