@@ -1,0 +1,1 @@
+*{font-family:Arial,Helvetica,sans-serif}body{margin:24px}header h1{text-align:center}.compare{display:flex;gap:20px;justify-content:center;align-items:flex-start} .box{width:200px;padding:30px;border:10px solid #0366d6;background:#eaf3ff} .default p{background:#fff;padding:0;margin:0} .borderbox{box-sizing:border-box} .borderbox p{background:#fff;padding:0;margin:0}
