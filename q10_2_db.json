@@ -1,0 +1,34 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "department": "Engineering",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "department": "Sales",
+      "status": "inactive"
+    },
+    {
+      "id": 3,
+      "name": "Carol Davis",
+      "department": "HR",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "name": "David Wilson",
+      "department": "Marketing",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "name": "Emma Martinez",
+      "department": "Engineering",
+      "status": "inactive"
+    }
+  ]
+}

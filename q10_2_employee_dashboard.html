@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Q2 - Employee Status Dashboard</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+    th { background: #f5f5f5; }
+    .toggle-btn { padding: 6px 12px; cursor: pointer; border: 1px solid #666; border-radius: 4px; }
+    .active { background: #2ecc71; color: white; }
+    .inactive { background: #e74c3c; color: white; }
+    .error { color: red; margin-top: 10px; }
+    .loading { opacity: 0.6; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <h1>Employee Status Dashboard</h1>
+  <div id="errorMessage" class="error"></div>
+  <table id="employeeTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="employeeBody"></tbody>
+  </table>
+
+  <script src="q10_2_employee_dashboard.js"></script>
+</body>
+</html>

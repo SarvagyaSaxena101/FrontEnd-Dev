@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Q3 - Task Manager</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .controls { margin-bottom: 20px; }
+    select { padding: 8px; font-size: 1rem; }
+    #taskList { list-style: none; padding: 0; }
+    .task-item { display: flex; align-items: center; gap: 10px; padding: 12px; border: 1px solid #ddd; margin-bottom: 8px; border-radius: 4px; }
+    .task-item.completed { opacity: 0.6; text-decoration: line-through; }
+    .task-priority { padding: 4px 8px; border-radius: 4px; font-weight: bold; }
+    .high { background: #e74c3c; color: white; }
+    .medium { background: #f39c12; color: white; }
+    .low { background: #3498db; color: white; }
+  </style>
+</head>
+<body>
+  <h1>Task Manager</h1>
+  <div class="controls">
+    <label for="priorityFilter">Filter by:</label>
+    <select id="priorityFilter">
+      <option value="">All Tasks</option>
+      <option value="low">Low Priority</option>
+      <option value="medium">Medium Priority</option>
+      <option value="high">High Priority</option>
+      <option value="completed">Completed</option>
+    </select>
+  </div>
+
+  <ul id="taskList"></ul>
+
+  <script src="q10_3_task_manager.js"></script>
+</body>
+</html>

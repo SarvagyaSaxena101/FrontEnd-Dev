@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Q4 - Multi-API Dashboard</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .dashboard { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; text-align: center; }
+    .card h3 { margin: 0 0 10px 0; }
+    .card .value { font-size: 2.5rem; font-weight: bold; color: #2c3e50; }
+    .skeleton { background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%); background-size: 200% 100%; animation: loading 1.5s infinite; height: 60px; border-radius: 4px; }
+    @keyframes loading { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+    .warning { background: #fff3cd; border: 1px solid #ffc107; padding: 12px; margin-top: 20px; border-radius: 4px; color: #856404; }
+  </style>
+</head>
+<body>
+  <h1>Multi-API Dashboard</h1>
+  <div id="warningArea"></div>
+  <div class="dashboard">
+    <div class="card">
+      <h3>Total Users</h3>
+      <div id="usersValue" class="skeleton"></div>
+    </div>
+    <div class="card">
+      <h3>Total Orders</h3>
+      <div id="ordersValue" class="skeleton"></div>
+    </div>
+    <div class="card">
+      <h3>Total Products</h3>
+      <div id="productsValue" class="skeleton"></div>
+    </div>
+  </div>
+
+  <script src="q10_4_multi_api_dashboard.js"></script>
+</body>
+</html>
