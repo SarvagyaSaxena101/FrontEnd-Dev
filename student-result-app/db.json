@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "section": "A",
+      "marks": 85,
+      "grade": "A"
+    },
+    {
+      "id": 2,
+      "name": "Bob Smith",
+      "section": "B",
+      "marks": 72,
+      "grade": "B"
+    },
+    {
+      "id": 3,
+      "name": "Carol Davis",
+      "section": "A",
+      "marks": 92,
+      "grade": "A+"
+    },
+    {
+      "id": 4,
+      "name": "David Wilson",
+      "section": "C",
+      "marks": 65,
+      "grade": "C"
+    },
+    {
+      "id": 5,
+      "name": "Emma Martinez",
+      "section": "B",
+      "marks": 78,
+      "grade": "B"
+    }
+  ]
+}

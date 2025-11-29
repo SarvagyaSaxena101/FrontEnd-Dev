@@ -1,0 +1,159 @@
+/* src/styles/StudentList.css */
+/* Student list view styles */
+
+.list-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  animation: slideInUp 0.3s ease;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.list-header h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.list-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table thead {
+  background-color: #ecf0f1;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  color: var(--secondary-color);
+  letter-spacing: 0.5px;
+}
+
+.students-table th {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 2px solid var(--border-color);
+}
+
+.students-table td {
+  padding: 15px;
+  border-bottom: 1px solid #ecf0f1;
+}
+
+.students-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.students-table tbody tr:nth-child(even) {
+  background-color: #fafbfc;
+}
+
+.grade-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: center;
+  min-width: 50px;
+  color: white;
+}
+
+.grade-Aplus,
+.grade-A {
+  background-color: #27ae60;
+}
+
+.grade-B {
+  background-color: #3498db;
+}
+
+.grade-C {
+  background-color: #f39c12;
+}
+
+.grade-D {
+  background-color: #e67e22;
+}
+
+.grade-F {
+  background-color: #e74c3c;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.action-buttons .btn {
+  padding: 6px 12px;
+  font-size: 0.8rem;
+}
+
+.no-data {
+  padding: 30px;
+  text-align: center;
+  color: #7f8c8d;
+  font-style: italic;
+  background-color: #ecf0f1;
+}
+
+@media (max-width: 768px) {
+  .list-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .list-actions {
+    width: 100%;
+  }
+
+  .list-actions .btn {
+    flex: 1;
+  }
+
+  .students-table {
+    font-size: 0.9rem;
+  }
+
+  .students-table th,
+  .students-table td {
+    padding: 10px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons .btn {
+    width: 100%;
+  }
+}
