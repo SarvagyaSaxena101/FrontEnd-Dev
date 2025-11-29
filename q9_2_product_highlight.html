@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Q2 - Product Highlight</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+    body{font-family:Arial;padding:20px}
+    .products{display:flex;gap:12px;flex-wrap:wrap}
+    .product{width:180px;border:1px solid #ccc;padding:8px;position:relative}
+    .product.highlight{outline:3px solid #4caf50}
+    .product .details{display:none;background:#f8f8f8;padding:6px;margin-top:6px}
+    .favorite{position:absolute;top:6px;right:6px;cursor:pointer}
+    .favorite.selected{color:gold}
+    .discount\[data-discount\] { /* placeholder to show attribute selector example */ }
+    .out-of-stock{opacity:0.5}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Products</h1>
+  </header>
+  <main>
+    <section class="products" id="productsList">
+      <!-- Each product uses data attributes for discount and stock -->
+      <article class="product" data-id="1" data-discount="10" data-stock="12">
+        <div class="favorite">☆</div>
+        <h3 class="title">Wireless Mouse</h3>
+        <p class="price">$25</p>
+        <div class="details">Ergonomic, 2.4GHz, battery included.</div>
+      </article>
+
+      <article class="product" data-id="2" data-stock="0">
+        <div class="favorite">☆</div>
+        <h3 class="title">USB-C Hub</h3>
+        <p class="price">$40</p>
+        <div class="details">6 ports, aluminum finish.</div>
+      </article>
+
+      <article class="product" data-id="3" data-discount="20" data-stock="6">
+        <div class="favorite">☆</div>
+        <h3 class="title">Bluetooth Speaker</h3>
+        <p class="price">$60</p>
+        <div class="details">12h battery, waterproof.</div>
+      </article>
+
+      <article class="product" data-id="4" data-stock="4">
+        <div class="favorite">☆</div>
+        <h3 class="title">Laptop Stand</h3>
+        <p class="price">$30</p>
+        <div class="details">Aluminum, adjustable height.</div>
+      </article>
+
+      <article class="product" data-id="5" data-discount="5" data-stock="2">
+        <div class="favorite">☆</div>
+        <h3 class="title">Noise-Cancelling Headphones</h3>
+        <p class="price">$120</p>
+        <div class="details">Active noise cancellation.</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="q9_2_product_highlight.js"></script>
+</body>
+</html>
